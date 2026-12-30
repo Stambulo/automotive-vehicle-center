@@ -1,7 +1,7 @@
 name: Unit Tests
 
 on:
-  push: {}
+  push: { }
   pull_request:
     branches:
       - master
@@ -23,6 +23,9 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
+
+      - name: Run Detekt
+      - run: bash ./gradlew detekt
 
       - name: Run unit tests
         run: bash ./gradlew test

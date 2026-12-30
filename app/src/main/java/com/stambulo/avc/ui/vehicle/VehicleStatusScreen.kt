@@ -8,6 +8,6 @@ import androidx.compose.ui.Modifier
 fun VehicleStatusScreen(modifier: Modifier = Modifier) {
     Text(
         text = "Vehicle Status",
-        modifier = modifier
+        modifier = modifier,
     )
 }

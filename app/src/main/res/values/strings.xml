@@ -2,4 +2,5 @@
     <string name="app_name">Automotive Vehicle Center</string>
     <string name="app_short_name" translatable="false">AVC</string>
     <string name="vehicle_status">Vehicle Status</string>
+    <string name="signal_explorer">Signal Explorer</string>
 </resources>
