@@ -2,3 +2,13 @@ naming:
   FunctionNaming:
     ignoreAnnotated:
       - 'Composable'
+
+ktlint:
+  active: true
+
+  ImportOrdering:
+    active: true
+    layout: '*'
+
+  FunctionSignature:
+    active: false

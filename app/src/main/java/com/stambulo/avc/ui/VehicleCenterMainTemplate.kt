@@ -16,14 +16,14 @@ private val CarDomainWidth = 200.dp
 fun VehicleCenterMainTemplate(
     carDomain: @Composable () -> Unit,
     modifier: Modifier = Modifier,
-    content: @Composable () -> Unit
+    content: @Composable () -> Unit,
 ) {
     Row(modifier = modifier) {
         Surface(
             modifier = Modifier
                 .width(CarDomainWidth)
                 .fillMaxHeight(),
-            color = MaterialTheme.colorScheme.surface
+            color = MaterialTheme.colorScheme.surface,
         ) {
             carDomain()
         }
@@ -31,7 +31,7 @@ fun VehicleCenterMainTemplate(
         Box(
             modifier = Modifier
                 .weight(1f)
-                .fillMaxHeight()
+                .fillMaxHeight(),
         ) {
             content()
         }

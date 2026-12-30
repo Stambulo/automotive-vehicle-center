@@ -12,7 +12,7 @@ private val DarkColorScheme = darkColorScheme(
     background = DarkBackground,
     onBackground = DarkText,
     surface = DarkSurface,
-    onSurface = DarkText
+    onSurface = DarkText,
 )
 
 private val LightColorScheme = lightColorScheme(
@@ -21,17 +21,14 @@ private val LightColorScheme = lightColorScheme(
     background = LightBackground,
     onBackground = LightText,
     surface = LightSurface,
-    onSurface = LightText
+    onSurface = LightText,
 )
 
 @Composable
-fun AutomotiveVehicleCenterTheme(
-    darkTheme: Boolean = isSystemInDarkTheme(),
-    content: @Composable () -> Unit
-) {
+fun AutomotiveVehicleCenterTheme(darkTheme: Boolean = isSystemInDarkTheme(), content: @Composable () -> Unit) {
     MaterialTheme(
         colorScheme = if (darkTheme) DarkColorScheme else LightColorScheme,
         typography = Typography,
-        content = content
+        content = content,
     )
 }
